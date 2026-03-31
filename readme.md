@@ -1,5 +1,8 @@
-![Figure 1. SFT baseline performance.](SFT_output.jpg)
+![SFT baseline performance](SFT_output.jpg)<br>
+*Figure 1. SFT baseline performance.*
 
-![Figure 2. Pure RL training outcome.](Pure_RL_output.png)
+![Pure RL training outcome](Pure_RL_output.png)<br>
+*Figure 2. Pure RL training outcome.*
 
-![Figure 3. SFT + RL combined performance.](SFT_RL_output.png)
+![SFT + RL combined performance](SFT_RL_output.png)<br>
+*Figure 3. SFT + RL combined performance.*
